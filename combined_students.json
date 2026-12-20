@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Asha",
+    "marks": [
+      88.0,
+      92.0,
+      85.0
+    ],
+    "total": 265.0,
+    "average": 88.33,
+    "grade": "A",
+    "api_info": {
+      "email": "Sincere@april.biz",
+      "city": "Gwenborough"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Rohan",
+    "marks": [
+      74.0,
+      69.0,
+      81.0
+    ],
+    "total": 224.0,
+    "average": 74.67,
+    "grade": "B",
+    "api_info": {
+      "email": "Shanna@melissa.tv",
+      "city": "Wisokyburgh"
+    }
+  },
+  {
+    "id": "3",
+    "name": "Meera",
+    "marks": [
+      95.0,
+      91.0,
+      94.0
+    ],
+    "total": 280.0,
+    "average": 93.33,
+    "grade": "A+",
+    "api_info": {
+      "email": "Nathan@yesenia.net",
+      "city": "McKenziehaven"
+    }
+  }
+]
